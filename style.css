@@ -1,0 +1,537 @@
+body{
+    background-color: #e2e7e6;
+}
+*{
+    margin: 0;
+    font-family: Arial;
+    /* border: border-box; */
+}
+
+.navbar{
+    height: 60px;
+    background: #0f1111;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+}
+
+.nav-logo{
+    height: 50px;
+    width: 114px;
+    /* margin-left: 10px; */
+}
+
+.logo{
+    margin-top: -5px;
+    background-image: url("Amazon-Symbole.png");
+    background-size: cover;
+    height: 50px;
+    width: 114px;
+}
+
+.border:hover{
+    border: 1px solid white;
+    border-radius: 2px;
+}
+/* location icon */
+.nav-address{
+    font-size: 0.80rem;
+    align-content: center;
+    margin: 5px 2px 5px 0px;
+    /* padding: 0px 9px; */
+}
+.add-tag{
+    margin-left: 20px;
+}
+.addicon{
+    margin: 0px ;
+}
+.add-icon{
+    font-size:  1rem;
+    font-weight: bold;
+}
+/* search bar */
+.navsearch{
+    display:  flex;
+    /* height: 40px; */
+    border-radius: 5px;
+    align-items: center;
+    /* margin-left: 15px; */
+}
+
+.search-select-box{
+    border-radius: 4px 0px 0px 4px;
+    background: #e6e6e6;
+    padding: 0px 5px 0px 5px;
+    align-content: center;
+    border: none;
+}
+.search-select{
+    color: #555;
+    background: #e6e6e6;
+    width: 45px;
+    padding-left: 5px;
+    height: 40px;
+    font-size: small;
+    border: none ;
+}
+
+.search-input{
+    border: none;
+    height:38px;
+    width: 800px;
+    padding-left: 7px;
+    font-weight: 500;
+    font-size: 1rem;
+}
+
+.search-icon{
+    color: #0f1111;
+    width: 45px;
+    height: 40px;
+    display: flex;
+    font-size: 1.2rem;
+    border-radius: 0px 4px 4px 0px;
+    align-items: center;
+    justify-content: center;
+    background: #febd68;
+    border: none;
+}
+
+/* selecing language */
+.navlang{
+    display: flex;
+    font-size: 14px;
+    /* margin-left: 20px; */
+    margin-top: 15px;
+    font-weight: bold;
+}
+#flag{
+    height: 16px;
+    width: 20px;
+    background-size:cover ;
+    margin: 0px 4px 0 0;
+
+}
+/* .flag-box{
+    display: flex;
+    align-items: first baseline;
+    justify-content: first baseline;
+} */
+
+#lang-select{
+    border: none;
+    background-color: #0f1111;
+    color: #555;
+}
+
+/* sign in */
+.signin{
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+#si{
+    font-size: 0.75rem;
+}
+
+/* .navsearch:active{
+    border: 2px solid orange;
+} */
+
+:is(.search-select, .search-input):focus{
+    border: 2px solid orange;
+}
+
+.navcart{
+    font-size: 30px;
+    margin-right: 5px;
+}
+
+.navcart span{
+    font-size: 15px;
+    font-weight: 600;
+}
+
+/* panel bar */
+.panel{
+    display: flex;
+    height: 39px;
+    background-color: #232f3E;
+    color: #ffff;
+    align-content: center;
+    font-size: 14px;
+    padding-left: 11px;
+}
+
+.panel a{
+    display: flex;
+    padding: 8px 9px;
+    font-size: large;
+    align-items: center;
+}
+
+.panel a span{
+    font-size: 14px;
+    font-weight: 700;
+    padding-left: 5px;
+}
+.panel-elements{
+    background-color: #232f3E;
+    height: inherit;
+    padding: 0px 5px;
+    align-content: center;
+}
+.panel-elements a{
+    padding: 8px 5px;
+    font-size: 14px;
+}
+
+/* hero section main background img*/
+
+.image-container { 
+  position: relative;
+  width: 100%;
+  max-width: 1500px;
+  margin: 0px 10px 0 10px; /* Adjust size as needed */
+}
+
+.image-container img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.image-container::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  /* Fades from completely transparent (0%) to solid black (100%) at the bottom */
+  background: linear-gradient(to bottom, rgba(230, 88, 27, 0) 50%, #e2e7e6 100%);
+  pointer-events: none; /* Ensures clicks pass through the gradient overlay */
+}
+/* .hero-section{
+    background-image: url(71QcgptqadL._SX3000_.jpg);
+    height: 500px;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: flex-end;
+} */
+.hero-msg{
+    background: #fff;
+    font-size: 14px;
+    height: 40px;
+    width: 100% - 50px;
+    text-align: center;
+    align-content: center;
+    color: #0f1111;
+    margin: 0 1.6% 1% 1.6%;
+}
+
+.hero-msg a{
+    color: #2162A1;
+}
+
+/* shop section */
+
+.shoping-section{
+    position: absolute;
+    top: 40%;
+}
+.shop-section{
+    display: flex;
+    justify-content: space-evenly;
+    flex-wrap: wrap;
+}
+.boxs{
+    height: 400px;
+    width: 23%;
+    background: #fff;
+    align-content: center;
+    justify-items: center;
+    margin: 10px 0;
+}
+
+.box-container{
+    font-size: 14px;
+    height: 85%;
+    width: 90%;
+}
+
+.image-box{
+    margin-top: 15px;
+    height: 90%;
+    width: 100%;
+}
+.image-box img{
+    display: block;
+    width: 100%;
+    object-fit: contain;
+    margin-bottom: 20px; ;
+}
+
+/* #box2 div div{
+    width: 100%;
+    height: 100%;
+}
+#box2 div div img{
+    width: 150px;
+} */
+
+
+.box-4container{
+    
+}
+.image-row div span{
+    margin-top: 0px;
+    font-size: 12px;
+}
+
+
+.image-row {
+  display: flex;
+  gap: 10px; /* Optional spacing between images */
+  width: 100%;
+  margin-top:15px;
+}
+
+.image-row img {
+  flex: 1; /* Gives each image an equal share of the row width */
+  width: 100%; /* Ensures they scale down on smaller screens */
+  display: block;
+  object-fit: contain;
+}
+
+.image-2row{
+    margin-top: 20px;
+    margin-bottom: 30px;
+}
+
+
+/* third shoping box */
+
+/* .image-scroll{
+    padding: 10px 20px;
+    background: #000;
+    position:relative;
+    
+}
+
+.images-in-one-div{
+    width: 100%;
+    min-height: 220px;
+    height: 220px;
+    white-space: nowrap;
+    overflow: hidden;
+    position: relative;
+    margin: 0;
+}
+
+.images-in-one-div ul{
+    display: inline-block;
+    position: relative;
+    left: 0;
+    margin: 0 0 10px;
+    padding: 0;
+}
+
+.images-in-one-div ul li img{
+    width: auto;
+    height: auto;
+    max-width: 270px;
+    max-height: 200px;
+    vertical-align: middle;
+} */
+
+
+/* .best-sellers{
+    position: relative;
+    width: 100%;
+    background: #fff;
+    margin: 10px 1.6%;
+    padding: 10px 20px;
+    overflow: auto;
+    scroll-behavior: smooth;
+
+}
+
+.products{
+    list-style: none;
+    display: flex;
+    align-items: center;
+    scroll-behavior: smooth;
+    justify-content: space-evenly;
+}
+.product{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2px;
+} */
+
+.best-sellers{
+    width: 94.2%;
+    position: absolute;
+    background: #fff;
+    padding: 10px 20px;
+    overflow: hidden;
+    margin: 10px 1.6% 10px 1.6%;
+}
+
+.best-sellers h2{
+    font-size: 21px;
+    font-weight: 700;
+    margin-top: 10px;
+}
+
+.products{
+    list-style: none;
+    display: flex;
+    max-width: 100%;
+    align-items: center;
+    padding: 0;
+    margin: 0;
+    overflow: hidden;
+    scroll-behavior: smooth;
+}
+
+/* Scrollbar */
+.products:hover{
+    overflow-x: auto;
+    overflow-y: hidden;
+    opacity: 1;
+    transition:opacity  1s ease 0.5s;
+}
+.products::-webkit-scrollbar{
+    opacity: 0;
+    height: 8px;
+}
+
+.products::-webkit-scrollbar-thumb{
+    opacity: 0;
+    background: #a9a9a9;
+    border-radius: 10px;
+}
+
+.products::-webkit-scrollbar-thumb:hover{
+    background: #555;
+}
+/* Product Items */
+.product{
+    flex: 0 0 180px;
+    height: 180px;
+    display: flex;
+    flex-shrink: 0;
+    justify-content: center;
+    align-items: center;
+    padding: 1px;
+}
+
+.product img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Navigation Buttons */
+.nav-btn{
+    position: absolute;
+    top: 45%;
+    transform: translateY(-50%);
+
+    width: 50px;
+    height: 90px;
+
+    border: none;
+    background: #fff;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+    margin: 20px;
+    font-size: 30px;
+    cursor: pointer;
+    z-index: 10;
+}
+
+.left{
+    left: 0;
+}
+
+.right{
+    right: 0;
+}
+
+.nav-btn:hover{
+    background: #f3f3f3;
+}
+
+
+/* footer */
+
+footer{
+    width: 100%;
+    position: absolute;
+    bottom:-60%;
+    background: #232f3E;
+    color: #fff;
+}
+
+.back-to-top{
+    width: 100%;
+    font-size: 13px;
+    background: #37475a;
+    align-content: center;
+    text-align: center;
+    padding: 15px 0;
+    margin-bottom: 40px;
+}
+.foot-panel2{
+    display: flex;
+    justify-content: space-evenly;
+    margin-bottom: 40px;
+}
+.foot-panel2 ul{
+    list-style: none;
+}
+.foot-panel2 ul a{
+    display: block;
+    color: #ddd;
+    font-size: 14px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.foot-panel3{
+    color: #ddd;
+    font-size: 13px;
+    padding: 30px 135px;
+    display: flex;
+    align-content: center;
+    justify-content: center;
+    border-top: 0.1px solid #a9a9a9;
+}
+
+.logo-panel3{
+    background-image: url(Amazon-Symbole.png);
+    background-size: cover;
+    height: 50px;
+    width: 100px;
+    margin-right: 150px;
+}
+
+.button-panel3{
+    padding: 1px 18px 1px 8px;
+    border: 0.2px solid white;
+    border-radius: 3px;
+    align-content: center;
+    justify-content: center;
+    margin: 0 5px;
+}
+
+.foot-panel3 span{
+    display: flex;
+    justify-content: space-evenly;
+}
